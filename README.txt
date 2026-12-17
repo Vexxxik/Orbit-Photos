@@ -1,9 +1,4 @@
-Orbit Photos — PWA
-
-Публикация HTTPS:
-1. Распакуйте архив.
-2. Загрузите содержимое папки OrbitSite на статический хостинг с HTTPS (например, Cloudflare Pages или GitHub Pages).
-3. Откройте выданный хостингом HTTPS-адрес. На Android в Chrome: меню → Установить приложение / Добавить на главный экран.
-4. После первого открытия оболочка доступна офлайн при успешной регистрации service worker.
-
-Локальные фото хранятся в IndexedDB конкретного браузера и адреса сайта. Очистка данных сайта может удалить фото. Экспорта и облачной синхронизации в этой версии нет. Вход Google не подключён: для него требуется настройка OAuth в Google Cloud и реализация интеграции с выбранным API. Google Фото не предоставляет произвольный доступ ко всей библиотеке через обычный вход.
+Orbit Photos Plus
+Upload all files to the root of your GitHub Pages repository, replacing old files.
+Local import: choose images or a folder with the browser picker. Browsers cannot silently scan all device photos. Google Photos cloud sync is not included; export via Google Takeout and import extracted images, or configure a separate Google Photos Picker integration with OAuth. No automatic full library access.
+Private folder: create a password, add images or move a gallery image while unlocked. Encrypted locally with password-derived AES-GCM key. No password recovery or cloud backup. Browser data deletion removes local copies. Keep originals/backups. Folder picker availability depends on browser.
